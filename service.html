@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>خدماتنا - عيادة الفاروق</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero"><h1 id="t"></h1><p id="d"></p></header>
+<section class="pg">
+  <a class="back" href="index.html#top">&rarr; رجوع للخدمات</a>
+  <div class="grid" id="g"></div>
+  <p class="note">الصور أمثلة مؤقتة. استبدلها بصور حقيقية للعيادة.</p>
+  <p style="text-align:center"><a class="btn" href="index.html#book">احجز موعدك</a></p>
+</section>
+<script>
+var D={
+checkup:["كشف وتنظيف","فحص شامل وتنظيف الجير وتلميع الأسنان."],
+cosmetic:["تجميل وتبييض","تبييض وابتسامة هوليود وتجميل الأسنان."],
+braces:["تقويم الأسنان","تقويم معدني وشفاف لتعديل شكل الأسنان."],
+implants:["زراعة الأسنان","تعويض الأسنان المفقودة بزراعة ثابتة."]};
+var k=new URLSearchParams(location.search).get("s");if(!D[k])k="checkup";
+document.getElementById("t").textContent=D[k][0];
+document.getElementById("d").textContent=D[k][1];
+document.title=D[k][0]+" - عيادة الفاروق";
+var g=document.getElementById("g"),i;
+for(i=1;i<=6;i++){var x=document.createElement("div");x.className="ph";x.innerHTML="صورة "+i+"<br><small>(مكان صورة)</small>";g.appendChild(x)}
+</script>
+</body>
+</html>
