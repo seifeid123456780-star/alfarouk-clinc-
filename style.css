@@ -1,0 +1,28 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:Tahoma,Arial,sans-serif;background:#f4fbfb;color:#17323a;line-height:1.7}
+.hero{background:linear-gradient(135deg,#0e8b8b,#18b5a6);color:#fff;text-align:center;padding:56px 20px}
+.hero h1{margin:0 0 8px;font-size:1.7rem}
+section{padding:32px 18px;max-width:760px;margin:auto}
+h2{color:#0e6f6f;margin:0 0 14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{background:#fff;border-radius:14px;padding:16px;text-align:center;box-shadow:0 2px 8px #0001;font-size:1.6rem}
+.card h3{font-size:1rem;margin:6px 0 0}
+.rev{text-align:right;font-size:.95rem}.rev p{margin:6px 0}
+.stars{color:#f5a623;font-size:1.2rem;letter-spacing:2px}
+.ph{background:repeating-linear-gradient(45deg,#dcefef,#dcefef 10px,#cfe7e7 10px,#cfe7e7 20px);border-radius:14px;min-height:130px;display:flex;align-items:center;justify-content:center;text-align:center;color:#3b6b6b;padding:10px}
+.ph.after{background:repeating-linear-gradient(45deg,#d9f3e3,#d9f3e3 10px,#c7ebd6 10px,#c7ebd6 20px)}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.note{font-size:.8rem;color:#6a8a8a}
+.btn{display:inline-block;border:0;cursor:pointer;font:inherit;font-weight:bold;color:#fff;background:#f08a24;padding:12px 28px;border-radius:12px;box-shadow:0 5px 0 #b8600f;transition:transform .12s,box-shadow .12s,filter .15s;text-decoration:none}
+.btn:hover{filter:brightness(1.1)}
+.btn:active{transform:translateY(5px) scale(.97);box-shadow:0 0 0 #b8600f}
+form{display:grid;gap:10px}
+input,select{font:inherit;padding:12px;border:1px solid #bcd;border-radius:10px;background:#fff}
+details{background:#fff;border-radius:12px;padding:12px 16px;margin-bottom:8px;box-shadow:0 2px 6px #0001}
+summary{cursor:pointer;font-weight:bold}
+footer{text-align:center;padding:24px}
+.fab{position:fixed;bottom:18px;left:18px;width:58px;height:58px;border-radius:50%;background:#25d366;color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.7rem;text-decoration:none;box-shadow:0 4px 0 #17984a,0 6px 14px #0004;transition:transform .12s,box-shadow .12s;z-index:9}
+.fab:active{transform:translateY(4px);box-shadow:0 0 0 #17984a}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.btn,.fab{transition:none}.btn:active,.fab:active{transform:none}}
